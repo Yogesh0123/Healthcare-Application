@@ -45,47 +45,33 @@ HealthCare
 # 📷 Screenshots
 
 ## Splash Screen
-![](Screenshots/splash-screen.png.jpg)
+![](screenshots/splash-screen.png.jpg)
 
-## Login Screen
-![](Screenshots/login-screen.png.jpg)
+![](screenshots/login-screen.png.jpg)
 
-## Home Screen
-![](Screenshots/home-screen.png.jpg)
+![](screenshots/home-screen.png.jpg)
 
-## Doctor Search
-![](Screenshots/doctor-search.png.jpg)
+![](screenshots/doctor-search.png.jpg)
 
-## Doctor Search 2
-![](Screenshots/doctor-search2.png.jpg)
+![](screenshots/doctor-search2.png.jpg)
 
-## Health Articles
-![](Screenshots/health-articles.png.jpg)
+![](screenshots/health-articles.png.jpg)
 
-## Medicine List
-![](Screenshots/medicine-list.png.jpg)
+![](screenshots/appointment-booking.png.jpg)
 
-## Medicine Cart
-![](Screenshots/medicine-cart.png.jpg)
+![](screenshots/appointment-booking-date.png.jpg)
 
-## Appointment Booking
-![](Screenshots/appointment-booking.png.jpg)
+![](screenshots/appointment-booking-Time.png.jpg)
 
-## Appointment Booking Date
-![](Screenshots/appointment-booking-date.png.jpg)
+![](screenshots/medicine-list.png.jpg)
 
-## Appointment Booking Time
-![](Screenshots/appointment-booking-Time.png.jpg)
+![](screenshots/medicine-cart.png.jpg)
 
-## Lab Test
-![](Screenshots/lab-test.png.jpg)
+![](screenshots/lab-test.png.jpg)
 
-## Order Details
-![](Screenshots/order-details.png.jpg)
+![](screenshots/order-details.png.jpg)
 
-## Logo
-![](Screenshots/Logo.png.jpg)
-
+![](screenshots/Logo.png.jpg)
 ---
 
 # 👨‍💻 Developer
